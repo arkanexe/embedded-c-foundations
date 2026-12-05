@@ -1,0 +1,24 @@
+# Compiled binaries & object files
+*.exe
+*.out
+*.o
+*.obj
+*.elf
+*.bin
+*.hex
+*.map
+*.d
+*.a
+*.so
+*.dll
+
+# Preprocessor / assembly artifacts (optional if generated temporarily)
+*.i
+*.s
+
+# Debug & editor files
+*.pdb
+*.ilk
+.vscode/
+.DS_Store
+Thumbs.db
